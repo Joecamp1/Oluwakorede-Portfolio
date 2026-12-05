@@ -73,6 +73,9 @@ section{padding:72px 0}
 .cs{margin:0 0 20px;font-size:16px;color:var(--muted)}
 .cs dt{font-weight:600;color:var(--ink);margin-top:10px}
 .cs dd{margin:2px 0 0}
+.cs .cl{margin:6px 0 0;padding-left:20px}
+.cs .cl li{margin-bottom:8px}
+.cs .cl strong{color:var(--ink)}
 .body ul.pts{margin:0 0 22px;padding-left:20px;color:var(--muted);font-size:16px}
 .body ul.pts li{margin-bottom:6px}
 .body .link{color:var(--accent);font-weight:600;text-decoration:none}
@@ -174,8 +177,23 @@ footer{padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
       <dt>Decision supported</dt><dd>Where revenue comes from and how it varies by year, season, product container, shipping method and salesperson.</dd>
       <dt>Data and method</dt><dd>Four yearly CSV files (2014 to 2017) were combined into one fact table with six dimension tables (star schema), and the dashboard was built in Power BI with DAX.</dd>
       <dt>Orders vs. sales transactions</dt><dd>The 5,516 orders are unique customer checkouts. The 8,399 sales transactions are the individual product line items inside those checkouts, about 1.52 per order. The gap reflects multi-item purchases, not duplicate records, and average order value is calculated per order.</dd>
-      <dt>Findings</dt><dd>$14.7M total revenue from 5,516 orders, an average order value of about $2,672.</dd>
-      <dt>Limitations</dt><dd>Revenue is not profit: margins and costs are not included, so product and container results describe revenue only. Lower sales in some months are not yet tested against stock, pricing or promotions, and four years is a limited base for seasonality. Salesperson comparisons use revenue alone and ignore territories, targets and customer allocation.</dd>
+      <dt>Conclusions</dt><dd><ul class="cl">
+       <li><strong>Overall:</strong> $14.7M in revenue from 5,516 orders, with an average order value of $2,672 and an average discount of 5%.</li>
+       <li><strong>Yearly trend:</strong> 2014 was the strongest year (about $4.1M). Revenue fell roughly 15% in 2015, bottomed out in 2016 (about $3.4M), and recovered about 7% in 2017. It is still around 10% below the 2014 peak.</li>
+       <li><strong>Top salesperson:</strong> Bob leads with about $5.0M, narrowly ahead of John (about $4.9M) and Richard (about $4.8M). The gap between first and last is only about 4%, so revenue is spread evenly across the team rather than dependent on one person.</li>
+       <li><strong>Seasonality:</strong> Revenue peaks in December and January (about $1.45M each) and again in September and October. June is the weakest month at about $1.0M, roughly 30% below the peak.</li>
+       <li><strong>Products:</strong> Small Box is the clear leader at about $5.2M (around 35% of revenue). Small Box, Jumbo Drum and Jumbo Box together bring in about 78%, while Medium Box, Small Pack and Wrap Bag combined contribute under 10%.</li>
+       <li><strong>Shipping:</strong> Regular Air carries about half of revenue, Delivery Truck about 40%, and Express Air less than 10%.</li>
+       <li><strong>Order priority:</strong> Revenue is spread fairly evenly across priority levels. Low and High priority lead at about $3.2M each, and Critical is lowest at about $2.7M, so priority level does not drive revenue.</li>
+      </ul></dd>
+      <dt>How to move sales forward</dt><dd><ol class="cl">
+       <li><strong>Build on the 2017 recovery.</strong> Revenue turned upward after two weak years, so the focus should be on winning back the roughly $0.4M annual gap to 2014.</li>
+       <li><strong>Spread Bob’s results across the team.</strong> Review Bob’s customer and product mix and use it to coach John and Richard. Lifting both by even a few percent would raise total revenue.</li>
+       <li><strong>Plan around the seasons.</strong> Stock up and run campaigns ahead of the September to January peak, and use bundles or promotions to lift the June to August dip.</li>
+       <li><strong>Protect the top three containers.</strong> Keep Small Box, Jumbo Drum and Jumbo Box well stocked, and test bundling the three lowest earners with them.</li>
+       <li><strong>Test the shipping mix.</strong> Express Air is under 10% of revenue, so trial promoting it as a premium option while keeping Regular Air and Delivery Truck as the cost-efficient defaults.</li>
+       <li><strong>Use the 5% discount strategically.</strong> Test targeting discounts at slow months (June to August) rather than applying them evenly.</li>
+      </ol></dd>
      </dl>
      <a class="link" href="https://github.com/Joecamp1/Sales-Analysis">View project on GitHub</a>
     </div>
