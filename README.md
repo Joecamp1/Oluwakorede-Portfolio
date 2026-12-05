@@ -17,13 +17,13 @@ An interactive dashboard analysing 8,399 sales transactions (2014 to 2017). I co
 
 **Analysis Findings**
 
-Overall: $14.7M in revenue from 5,516 orders, with an average order value of $2,672 and an average discount of 5%.
-Yearly trend: 2014 was the strongest year (about $4.1M). Revenue fell roughly 15% in 2015, bottomed out in 2016 (about $3.4M), and recovered about 7% in 2017. It is still around 10% below the 2014 peak.
-Top salesperson: Bob leads with about $5.0M, narrowly ahead of John (about $4.9M) and Richard (about $4.8M). The gap between first and last is only about 4%, so revenue is spread evenly across the team rather than dependent on one person.
-Seasonality: Revenue peaks in December and January (about $1.45M each) and again in September and October. June is the weakest month at about $1.0M, roughly 30% below the peak.
-Products: Small Box is the clear leader at about $5.2M (around 35% of revenue). Small Box, Jumbo Drum and Jumbo Box together bring in about 78%, while Medium Box, Small Pack and Wrap Bag combined contribute under 10%.
-Shipping: Regular Air carries about half of revenue, Delivery Truck about 40%, and Express Air less than 10%.
-Order priority: Revenue is spread fairly evenly across priority levels. Low and High priority lead at about $3.2M each, and Critical is lowest at about $2.7M, so priority level does not drive revenue.
+- Overall: $14.7M in revenue from 5,516 orders, with an average order value of $2,672 and an average discount of 5%.
+- Yearly trend: 2014 was the strongest year (about $4.1M). Revenue fell roughly 15% in 2015, bottomed out in 2016 (about $3.4M), and recovered about 7% in 2017. It is still around 10% below the 2014 peak.
+- Top salesperson: Bob leads with about $5.0M, narrowly ahead of John (about $4.9M) and Richard (about $4.8M). The gap between first and last is only about 4%, so revenue is spread evenly across the team rather than dependent on one person.
+- Seasonality: Revenue peaks in December and January (about $1.45M each) and again in September and October. June is the weakest month at about $1.0M, roughly 30% below the peak.
+- Products: Small Box is the clear leader at about $5.2M (around 35% of revenue). Small Box, Jumbo Drum and Jumbo Box together bring in about 78%, while Medium Box, Small Pack and Wrap Bag combined contribute under 10%.
+- Shipping: Regular Air carries about half of revenue, Delivery Truck about 40%, and Express Air less than 10%.
+- Order priority: Revenue is spread fairly evenly across priority levels. Low and High priority lead at about $3.2M each, and Critical is lowest at about $2.7M, so priority level does not drive revenue.
 **Headline results:** $14.7M total revenue, 5,516 orders, about $2,672 average order value, and a 5% average discount.
 
 [Sales Analysis](https://github.com/Joecamp1/Sales-Analysis)
