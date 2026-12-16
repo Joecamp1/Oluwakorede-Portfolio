@@ -55,6 +55,7 @@ A four-page Power BI report analysing the Nigerian federal budget by Ministries,
 ## 📜 CERTIFICATION
 - [GOOGLE DATA ANALYTIC PROFESSIONAL CERTIFICATE](https://coursera.org/share/f0c86970a8290e35e73922a6886556a8)
 - [CWW TECH AFRICA](https://drive.google.com/file/d/1YQoBOw0FJTsmuRhN4vkSwfHAcUZZMBS-/view)
+- [TEAM OREO DATA ANALYST CERTIFICATION](https://drive.google.com/file/d/1M8Xg_JGpG7YVpcnCGSzs2o8bwIC30rmI/view?usp=sharing)
 
 ## 📫 CONTACT
 - [LinkedIn](https://www.linkedin.com/in/oluwakorede-campbell/)
